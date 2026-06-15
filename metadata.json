@@ -1,0 +1,6 @@
+{
+  "name": "Voice Assistant",
+  "description": "A Siri-like conversational AI assistant with a glowing voice orb, native speech recognition, text-to-speech feedback, and local tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
